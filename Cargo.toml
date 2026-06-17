@@ -1,0 +1,21 @@
+﻿[package]
+name = "rust-ownership-viz"
+version = "0.1.0"
+edition = "2021"
+description = "Rust 所有权/借用关系可视化分析工具"
+
+[[bin]]
+name = "rust-ownership-viz"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+syn = { version = "2", features = ["full", "extra-traits", "visit"] }
+quote = "1"
+proc-macro2 = { version = "1", features = ["span-locations"] }
+anyhow = "1"
+colored = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
